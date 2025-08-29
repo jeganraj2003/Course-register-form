@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register a course</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:black;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            text-align: center;
+        }
+        form {
+            max-width: 400px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(198, 17, 159, 0.699);
+        }
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+        input[type="text"],
+        input[type="email"],
+        select {
+            width: 98%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+            button{
+                background-color: green;
+                color: white;
+                font-weight: bold;
+                font-size: medium;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color:purple;
+            }
+
+        
+        </style>
+</head>
+<body>
+    <h1 style="color:rgb(167, 16, 197);">MIT with an exciting  courses</h1>
+    <form action="http://localhost:8080/courses/register" method="post">
+        <label for="name">Enter your name :</label><br>
+        <input type="text" name="name"><br><br>
+        
+        <label for="email">Enter your Email :</label><br>
+        <input type="email" name="emailId"><br><br>
+
+        <label  for="course">Choose a course :</label><br>
+        <select  id="course" name="courseName">
+            <option value="Java Essentials">Java Essentials</option>
+            <option value="Python for ML">Python for ML</option>
+            <option value="SpringBoot">Spring Boot</option>
+          
+           
+        </select>
+
+        <button type="submit" style="background-color:green; color:white;">Submit</button>
+
+
+
+    </form>
+    
+</body>
+</html>
